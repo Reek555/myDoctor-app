@@ -7,6 +7,7 @@ const bcrypt  = require("bcrypt")
 
 
 router.post("/", async (req, res) => {
+        console.log('###############1############')
 
         let { name, email, password, userType, latitud, longitud, specialization, address, workingHours, phone} = req.body
         
@@ -23,11 +24,12 @@ router.post("/", async (req, res) => {
                         let profile = Profile.build({userId: user.id, specialization, address, workingHours, phone})
                         await profile.save()
                 }
-
+                console.log('registered success!!!!')
                 res.send({success: true})
 
         }
         catch (err) {
+                console.log('registered not success!!!!')
                 console.log(err)
 
                 let Errors = {} 

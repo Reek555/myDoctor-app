@@ -47,6 +47,7 @@ function Register ({navigation}) {
 
 
     const fetchData = () => {
+      console.log("#########2#####")
       setLoading(true)
       data.userType = userType
 
@@ -57,6 +58,7 @@ function Register ({navigation}) {
         data: data
 
       }).then((res) => {
+          console.log("#########4#####")
           setValidationErrors({})
           setLoading(false)
           navigation.navigate("logIn")
@@ -64,6 +66,7 @@ function Register ({navigation}) {
       )
       .catch (
         (err) => {
+          console.log('#######3#######', err)
           setValidationErrors(err.response.data)
           setLoading(false)
         })

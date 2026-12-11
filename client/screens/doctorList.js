@@ -4,7 +4,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { ListItem  } from '@rneui/themed';
 import Frame from '../components/frame';
 import { useState } from 'react';
-import MapView, {Marker} from 'react-native-maps'
+//import MapView, {Marker} from 'react-native-maps'
 import BASE_URL from '../config/urls';
 import React from 'react';
 
@@ -56,7 +56,7 @@ function DoctorsList () {
             <View>
               {modalContent}
 
-{              <MapView
+{/* {              <MapView
                 style= {styles.map}
                 initialRegion={{
                   latitude: location.lat|| 37.78825,
@@ -73,7 +73,7 @@ function DoctorsList () {
                       title = "this is a marker"/>
 
               </MapView>
-               }
+               } */}
               <View style = {styles.button}>
                 <Button  onPress = {() => setVisible(false)} title = "go back"></Button>
               </View>
